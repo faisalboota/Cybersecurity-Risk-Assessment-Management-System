@@ -1,0 +1,20 @@
+[
+    {
+        "asset": "gold",
+        "threat": "web",
+        "vulnerability": "no",
+        "likelihood": 3,
+        "impact": 2,
+        "risk_score": 6,
+        "risk_level": "Medium"
+    },
+    {
+        "asset": "h",
+        "threat": " 2",
+        "vulnerability": "2",
+        "likelihood": 1,
+        "impact": 1,
+        "risk_score": 1,
+        "risk_level": "Low"
+    }
+]
